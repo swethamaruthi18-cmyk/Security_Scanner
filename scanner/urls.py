@@ -1,0 +1,10 @@
+from django.urls import path
+from . import views
+
+urlpatterns = [
+    path('', views.home),
+    path('scan', views.scan_headers),
+    path('api', views.api_docs),
+    path('docs', views.documentation),
+    path('contact', views.contact_info),
+]
